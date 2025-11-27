@@ -4,7 +4,7 @@
             <SidebarJoss/>
             <div class="">
                 <NavBarPreline/>
-                <div><AchievementList/></div>
+                <div><RouterView/></div>
             </div>
         </div>
     </div>
@@ -14,7 +14,6 @@
 import SidebarJoss from '../components/SidebarJoss.vue';
 import NavBarPreline from '../components/NavBarPreline.vue';
 import { RouterView } from 'vue-router';
-import AchievementList from '../components/AchievementList.vue';
 
 </script>
 

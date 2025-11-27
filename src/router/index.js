@@ -388,7 +388,27 @@ const router = createRouter({
     {
       name: 'laporan',
       path: '/laporan',
-      component: () => import("../views/MainLaporanView.vue")
+      component: () => import("../views/MainLaporanView.vue"),
+      children: [
+        {
+          path: 'balance-sheet',
+          name: 'balance_sheet',
+          component: () => import("../warga/LaporanBalanceSheet.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin","officer"],
+          },
+        },
+        {
+          path: 'asset-report',
+          name: 'asset_report',
+          component: () => import("../warga/LaporanAsset.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin","officer"],
+          },
+        },
+      ],
     },
     {
       path: "/cobasidebar",
