@@ -15,7 +15,7 @@ const router = createRouter({
     {
       path: "/chart",
       name: "chart",
-      component: () => import("../components/IncomeExpenseChart.vue")
+      component: () => import("../components/IncomeExpenseChart.vue"),
     },
     {
       path: "/main",
@@ -408,6 +408,42 @@ const router = createRouter({
             allowedRoles: ["admin","officer"],
           },
         },
+        {
+          path: 'balance-sheet-full',
+          name: 'balance_sheet_full',
+          component: () => import("../warga/LaporanBalanceSheetFull.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin","officer"],
+          },
+        },
+        {
+          path: 'balance-sheet-full-analytic',
+          name: 'balance_sheet_full_analytic',
+          component: () => import("../warga/LaporanBalanceSheetFullAnalytic.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin","officer"],
+          },
+        },
+        {
+          path: 'balance-sheet-multi-company',
+          name: 'balance_sheet_multi_company',
+          component: () => import("../warga/LaporanBalanceSheetMultiCompany.vue"),
+          meta: {
+            requiresAuth: true,
+            allowedRoles: ["admin","officer"],
+          },
+        },
+          {
+            path: 'balance-sheet-multi-company-elimination',
+            name: 'balance_sheet_multi_company_elimination',
+            component: () => import("../warga/LaporanBalanceSheetMultiCompanyWithElimination.vue"),
+            meta: {
+              requiresAuth: true,
+              allowedRoles: ["admin","officer"],
+            },
+          },
       ],
     },
     {

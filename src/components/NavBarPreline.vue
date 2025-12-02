@@ -19,7 +19,7 @@
                 class="h-6 w-6 outline-1 ml-1 outline-black rounded-full"
               />
               </div>
-              <div class="ml-2 text-slate-500 font-Roboto text-xs">Manajemen Keuangan Warga Lingkup RT/RW</div>
+              <div class="ml-2 text-slate-500 font-Roboto text-xs">Laporan SAKEP</div>
             </div>
               
             </a>
